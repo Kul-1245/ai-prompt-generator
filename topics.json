@@ -1,0 +1,138 @@
+{
+  "technology": {
+    "label": "Technology",
+    "icon": "💻",
+    "description": "Software, AI, hardware, cybersecurity, and innovation",
+    "keywords": ["system", "architecture", "implementation", "framework", "algorithm"],
+    "audience_default": "developers and tech enthusiasts",
+    "subtopics": [
+      "Artificial Intelligence",
+      "Web Development",
+      "Cybersecurity",
+      "Cloud Computing",
+      "Data Science",
+      "Blockchain",
+      "Mobile Development",
+      "DevOps"
+    ]
+  },
+  "science": {
+    "label": "Science",
+    "icon": "🔬",
+    "description": "Physics, biology, chemistry, space, and research",
+    "keywords": ["hypothesis", "research", "discovery", "experiment", "evidence"],
+    "audience_default": "curious learners and researchers",
+    "subtopics": [
+      "Physics",
+      "Biology",
+      "Chemistry",
+      "Astronomy",
+      "Environmental Science",
+      "Neuroscience",
+      "Genetics",
+      "Climate Science"
+    ]
+  },
+  "business": {
+    "label": "Business",
+    "icon": "📊",
+    "description": "Entrepreneurship, strategy, finance, and management",
+    "keywords": ["strategy", "growth", "ROI", "market", "stakeholder"],
+    "audience_default": "business professionals and entrepreneurs",
+    "subtopics": [
+      "Entrepreneurship",
+      "Marketing",
+      "Finance",
+      "Leadership",
+      "Product Management",
+      "Sales Strategy",
+      "Operations",
+      "Human Resources"
+    ]
+  },
+  "creative": {
+    "label": "Creative Arts",
+    "icon": "🎨",
+    "description": "Writing, design, music, film, and artistic expression",
+    "keywords": ["vision", "narrative", "aesthetic", "expression", "craft"],
+    "audience_default": "artists and creatives",
+    "subtopics": [
+      "Creative Writing",
+      "Graphic Design",
+      "Music Production",
+      "Screenwriting",
+      "Photography",
+      "Game Design",
+      "Animation",
+      "Poetry"
+    ]
+  },
+  "education": {
+    "label": "Education",
+    "icon": "📚",
+    "description": "Teaching, learning, curriculum, and skill development",
+    "keywords": ["learning objectives", "pedagogy", "curriculum", "assessment", "engagement"],
+    "audience_default": "educators and students",
+    "subtopics": [
+      "Curriculum Design",
+      "Online Learning",
+      "Early Childhood",
+      "Higher Education",
+      "STEM Education",
+      "Language Learning",
+      "Special Education",
+      "EdTech"
+    ]
+  },
+  "health": {
+    "label": "Health & Wellness",
+    "icon": "🏥",
+    "description": "Medicine, mental health, fitness, and nutrition",
+    "keywords": ["wellbeing", "treatment", "prevention", "diagnosis", "lifestyle"],
+    "audience_default": "health-conscious individuals",
+    "subtopics": [
+      "Mental Health",
+      "Nutrition",
+      "Fitness",
+      "Medical Research",
+      "Sleep Science",
+      "Chronic Illness",
+      "Preventive Care",
+      "Mindfulness"
+    ]
+  },
+  "philosophy": {
+    "label": "Philosophy",
+    "icon": "🧠",
+    "description": "Ethics, logic, metaphysics, and critical thinking",
+    "keywords": ["argument", "premise", "ethics", "reasoning", "perspective"],
+    "audience_default": "thinkers and curious minds",
+    "subtopics": [
+      "Ethics",
+      "Existentialism",
+      "Logic",
+      "Political Philosophy",
+      "Philosophy of Mind",
+      "Epistemology",
+      "Stoicism",
+      "Eastern Philosophy"
+    ]
+  },
+  "history": {
+    "label": "History",
+    "icon": "🏛️",
+    "description": "World events, civilizations, movements, and biographies",
+    "keywords": ["context", "causes", "consequences", "era", "legacy"],
+    "audience_default": "history enthusiasts and researchers",
+    "subtopics": [
+      "Ancient Civilizations",
+      "World Wars",
+      "Cultural History",
+      "Political History",
+      "Economic History",
+      "Social Movements",
+      "Colonial History",
+      "Modern History"
+    ]
+  }
+}

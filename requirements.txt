@@ -1,0 +1,11 @@
+# =============================================================================
+# requirements.txt — AI Prompt Generator
+# =============================================================================
+# The application is built entirely on the Python standard library.
+# No external packages are required to run the tool.
+#
+# Optional: install pytest to run the test suite.
+# =============================================================================
+
+# ── Development & testing ──
+pytest>=8.0.0

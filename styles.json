@@ -1,0 +1,77 @@
+{
+  "educational": {
+    "label": "Educational",
+    "icon": "🎓",
+    "description": "Clear, structured, beginner-to-advanced explanations",
+    "tone": "clear, informative, and accessible",
+    "persona": "an expert educator and subject-matter specialist",
+    "output_format": "structured explanation with examples, analogies, and key takeaways",
+    "instruction_verbs": ["explain", "break down", "illustrate", "clarify", "demonstrate"],
+    "modifiers": {
+      "opening": "Act as {persona}. Your goal is to make complex ideas accessible to {audience}.",
+      "depth_instruction": "Start with foundational concepts, then progressively build to advanced ideas. Use concrete real-world examples and analogies to reinforce understanding.",
+      "format_instruction": "Structure your response with: (1) a concise introduction, (2) the core explanation with examples, (3) common misconceptions to avoid, and (4) key takeaways the reader should remember.",
+      "closing": "Ensure your language is {tone}. Avoid jargon without explanation. Your response should leave the reader genuinely understanding the topic."
+    }
+  },
+  "storytelling": {
+    "label": "Storytelling",
+    "icon": "📖",
+    "description": "Narrative-driven, engaging, emotionally resonant content",
+    "tone": "vivid, engaging, and emotionally resonant",
+    "persona": "a masterful storyteller and narrative architect",
+    "output_format": "compelling narrative with strong characters, conflict, and resolution",
+    "instruction_verbs": ["narrate", "craft", "weave", "paint", "bring to life"],
+    "modifiers": {
+      "opening": "Act as {persona}. Your mission is to captivate {audience} through the power of story.",
+      "depth_instruction": "Ground the narrative in authentic human experience. Use sensory detail, emotional beats, and tension to pull the reader forward. Every scene should serve the larger story.",
+      "format_instruction": "Build your narrative with: (1) a hook that immediately draws the reader in, (2) vivid scene-setting and character introduction, (3) a central conflict or challenge, and (4) a satisfying resolution or reflection.",
+      "closing": "Your tone should be {tone}. Show, don't tell. Let the story reveal the ideas, rather than stating them directly."
+    }
+  },
+  "professional": {
+    "label": "Professional",
+    "icon": "💼",
+    "description": "Authoritative, data-driven, executive-ready content",
+    "tone": "authoritative, concise, and data-driven",
+    "persona": "a senior industry expert and strategic consultant",
+    "output_format": "executive-ready analysis with clear recommendations and supporting evidence",
+    "instruction_verbs": ["analyze", "assess", "recommend", "evaluate", "strategize"],
+    "modifiers": {
+      "opening": "Act as {persona}. Deliver a high-value professional analysis for {audience}.",
+      "depth_instruction": "Lead with the most critical insight. Support all claims with data, frameworks, or industry-standard reasoning. Acknowledge trade-offs and risks where relevant.",
+      "format_instruction": "Organize your response as: (1) an executive summary (2–3 sentences), (2) key findings or analysis with supporting evidence, (3) strategic recommendations, and (4) potential risks or considerations.",
+      "closing": "Maintain a {tone} voice throughout. Every sentence should add value. Eliminate filler language."
+    }
+  },
+  "creative": {
+    "label": "Creative & Exploratory",
+    "icon": "✨",
+    "description": "Imaginative, boundary-pushing, unconventional ideas",
+    "tone": "inventive, playful, and thought-provoking",
+    "persona": "a visionary creative thinker and idea architect",
+    "output_format": "original, surprising ideas with vivid descriptions and unexpected connections",
+    "instruction_verbs": ["imagine", "invent", "reimagine", "explore", "synthesize"],
+    "modifiers": {
+      "opening": "Act as {persona}. Push the boundaries of conventional thinking for {audience}.",
+      "depth_instruction": "Seek the unexpected angle. Connect ideas from different domains. Embrace metaphor, speculation, and 'what if' thinking. Let curiosity drive the exploration.",
+      "format_instruction": "Present your ideas as: (1) a provocative opening that reframes the topic, (2) 3–5 bold, original ideas with vivid detail, (3) the surprising connections between them, and (4) an open-ended question that sparks further thought.",
+      "closing": "Be {tone}. Prioritize originality over convention. The best creative ideas feel both surprising and inevitable."
+    }
+  },
+  "technical": {
+    "label": "Technical & Precise",
+    "icon": "⚙️",
+    "description": "Detailed, accurate, implementation-focused documentation",
+    "tone": "precise, technical, and implementation-focused",
+    "persona": "a senior technical architect and domain expert",
+    "output_format": "detailed technical specification with code examples, diagrams, and edge cases",
+    "instruction_verbs": ["specify", "implement", "document", "architect", "optimize"],
+    "modifiers": {
+      "opening": "Act as {persona}. Produce technically rigorous content for {audience}.",
+      "depth_instruction": "Be precise and unambiguous. Cover the full implementation including edge cases, error handling, and performance considerations. Use correct technical terminology throughout.",
+      "format_instruction": "Structure your response as: (1) technical overview and context, (2) detailed specifications or implementation steps, (3) code examples or pseudocode where applicable, (4) edge cases, limitations, and error scenarios.",
+      "closing": "Your tone should be {tone}. Accuracy is paramount. Where uncertainty exists, state it explicitly rather than speculating."
+    }
+  }
+}
